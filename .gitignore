@@ -1,0 +1,24 @@
+# 编译产物
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# 可执行文件
+go-learning
+
+# 测试与覆盖率
+*.test
+*.out
+coverage.txt
+
+# 依赖目录
+/vendor/
+
+# IDE / 编辑器
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
